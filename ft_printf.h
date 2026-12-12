@@ -6,14 +6,14 @@
 /*   By: pakiki <pakiki@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/19 10:03:54 by pakiki            #+#    #+#             */
-/*   Updated: 2026/11/19 10:28:52 by pakiki           ###   ########.fr       */
+/*   Updated: 2026/11/19 18:00:32 by pakiki           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef FT_PRINTF_H
 # define FT_PRINTF_H
 
-# include "libft.h"
+# include "libft/libft.h"
 # include <stdarg.h>
 # include <stdint.h>
 

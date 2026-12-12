@@ -111,6 +111,6 @@ Numeric and pointer conversions print digits recursively by dividing by the targ
 AI was used as a development and documentation assistant for:
 
 * 🐛 **C syntax & type debugging:** Explaining `INT_MIN` / `uintptr_t` safety, debugging some errors.
-* 🏗️ **Architecture & documentation:** Exploring integer/base helper patterns (including Piscine-style base conversion) and formatting this `README.md`.
+* 🏗️ **Architecture & documentation:** Exploring integer/base helper patterns and formatting this `README.md`.
 
 ✅ All code was reviewed and verified against `libft.h` and standard `printf` behavior.
